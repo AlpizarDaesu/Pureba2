@@ -1,0 +1,42 @@
+REPORTE DE SALONES
+==================
+Registro 1
+Salón: A
+Persona: A
+Fecha: A
+------------------
+Registro 2
+Salón: A2
+Persona: a2
+Fecha: a2a
+------------------
+Registro 3
+Salón: a3
+Persona: a3
+Fecha: a3
+------------------
+Registro 4
+Salón: a4
+Persona: a4
+Fecha: a4
+------------------
+Registro 5
+Salón: b1
+Persona: b1
+Fecha: b1
+------------------
+Registro 6
+Salón: b2
+Persona: b2
+Fecha: b2
+------------------
+Registro 7
+Salón: b3
+Persona: b3
+Fecha: b3
+------------------
+Registro 8
+Salón: b4
+Persona: b4
+Fecha: b4
+------------------
